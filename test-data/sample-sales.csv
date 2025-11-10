@@ -1,0 +1,21 @@
+date,product,category,quantity,revenue,region
+2024-01-15,Widget A,Electronics,45,2250,North
+2024-01-16,Gadget B,Electronics,32,1920,South
+2024-01-17,Tool C,Hardware,28,1680,East
+2024-01-18,Widget A,Electronics,52,2600,West
+2024-01-19,Device D,Electronics,41,2870,North
+2024-01-20,Tool C,Hardware,35,2100,South
+2024-01-21,Gadget B,Electronics,29,1740,East
+2024-01-22,Widget A,Electronics,48,2400,West
+2024-01-23,Device D,Electronics,55,3850,North
+2024-01-24,Tool E,Hardware,22,1760,South
+2024-01-25,Widget A,Electronics,61,3050,East
+2024-01-26,Gadget B,Electronics,38,2280,West
+2024-01-27,Device D,Electronics,47,3290,North
+2024-01-28,Tool C,Hardware,31,1860,South
+2024-01-29,Widget A,Electronics,54,2700,East
+2024-01-30,Tool E,Hardware,26,2080,West
+2024-02-01,Gadget B,Electronics,42,2520,North
+2024-02-02,Device D,Electronics,59,4130,South
+2024-02-03,Widget A,Electronics,67,3350,East
+2024-02-04,Tool C,Hardware,33,1980,West

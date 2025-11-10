@@ -1,0 +1,102 @@
+[
+  {
+    "customer_id": "C001",
+    "name": "Alice Johnson",
+    "age": 34,
+    "email": "alice.j@email.com",
+    "signup_date": "2023-06-15",
+    "subscription": "premium",
+    "total_spent": 1250.50,
+    "country": "USA"
+  },
+  {
+    "customer_id": "C002",
+    "name": "Bob Smith",
+    "age": 28,
+    "email": "bob.smith@email.com",
+    "signup_date": "2023-08-22",
+    "subscription": "basic",
+    "total_spent": 450.00,
+    "country": "Canada"
+  },
+  {
+    "customer_id": "C003",
+    "name": "Carol Williams",
+    "age": 42,
+    "email": "carol.w@email.com",
+    "signup_date": "2023-05-10",
+    "subscription": "premium",
+    "total_spent": 2100.75,
+    "country": "UK"
+  },
+  {
+    "customer_id": "C004",
+    "name": "David Brown",
+    "age": 31,
+    "email": "d.brown@email.com",
+    "signup_date": "2023-09-05",
+    "subscription": "basic",
+    "total_spent": 320.00,
+    "country": "USA"
+  },
+  {
+    "customer_id": "C005",
+    "name": "Emma Davis",
+    "age": 26,
+    "email": "emma.d@email.com",
+    "signup_date": "2023-07-18",
+    "subscription": "standard",
+    "total_spent": 875.25,
+    "country": "Australia"
+  },
+  {
+    "customer_id": "C006",
+    "name": "Frank Miller",
+    "age": 45,
+    "email": "frank.m@email.com",
+    "signup_date": "2023-04-12",
+    "subscription": "premium",
+    "total_spent": 3200.00,
+    "country": "USA"
+  },
+  {
+    "customer_id": "C007",
+    "name": "Grace Wilson",
+    "age": 29,
+    "email": "grace.w@email.com",
+    "signup_date": "2023-10-01",
+    "subscription": "basic",
+    "total_spent": 180.50,
+    "country": "Canada"
+  },
+  {
+    "customer_id": "C008",
+    "name": "Henry Moore",
+    "age": 37,
+    "email": "h.moore@email.com",
+    "signup_date": "2023-06-28",
+    "subscription": "standard",
+    "total_spent": 1450.00,
+    "country": "UK"
+  },
+  {
+    "customer_id": "C009",
+    "name": "Ivy Taylor",
+    "age": 33,
+    "email": "ivy.taylor@email.com",
+    "signup_date": "2023-08-14",
+    "subscription": "premium",
+    "total_spent": 1890.25,
+    "country": "USA"
+  },
+  {
+    "customer_id": "C010",
+    "name": "Jack Anderson",
+    "age": 41,
+    "email": "jack.a@email.com",
+    "signup_date": "2023-05-25",
+    "subscription": "standard",
+    "total_spent": 1120.75,
+    "country": "Australia"
+  }
+]
